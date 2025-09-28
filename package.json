@@ -1,0 +1,33 @@
+{
+  "name": "gtfs-data-ingestor",
+  "version": "1.0.0",
+  "description": "Application pour télécharger et organiser des fichiers GTFS",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "better-sqlite3": "^12.4.1",
+    "csv-parser": "^3.2.0",
+    "express": "^4.18.2",
+    "fs-extra": "^11.1.1",
+    "path": "^0.12.7",
+    "sqlite3": "^5.1.7",
+    "uuid": "^9.0.1",
+    "yauzl": "^2.10.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "keywords": [
+    "gtfs",
+    "transport",
+    "download",
+    "zip"
+  ],
+  "author": "Ton nom",
+  "license": "ISC"
+}
